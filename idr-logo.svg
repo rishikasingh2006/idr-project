@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="120">
+<rect x="20" y="20" width="80" height="80" fill="#ff6b00" transform="rotate(45 60 60)"/>
+<rect x="35" y="35" width="50" height="50" fill="white" transform="rotate(45 60 60)"/>
+<text x="130" y="65" font-size="26" font-family="Arial" fill="black">
+Institute of Digital Risk
+</text>
+</svg>
